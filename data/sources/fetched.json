@@ -4,13 +4,13 @@
     "version": "49"
   },
   "flags": {
-    "fetchedOn": "2026-11-17"
+    "fetchedOn": "2026-12-02"
   },
   "mledoze": {
     "fetchedOn": "2026-11-17",
     "commit": "fa4f62182d19ff4f8b325cde6387c9cd9d80955a"
   },
   "wikidata": {
-    "fetchedOn": "2026-11-18"
+    "fetchedOn": "2026-12-02"
   }
 }
